@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan Imbuhan meN- dan Me-kan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#202938;font:16px/1.55 Arial,sans-serif}main{max-width:900px;margin:28px auto;padding:0 14px}.panel{background:#fff;border:1px solid #dce3ec;border-radius:16px;padding:24px;box-shadow:0 8px 28px #1e293b0b}h1,h2{text-align:center;margin:4px 0}h1{font-size:25px}h2{font-size:21px}.sub{text-align:center;color:#64748b;margin:8px 0 22px}.section{margin-top:28px;padding-top:8px;border-top:1px solid #e2e8f0}.section h2{text-align:left;margin-bottom:8px}.instructions{background:#f2f6fb;padding:13px 15px;border-radius:10px;margin:12px 0}.en{display:block;color:#53657c;font-style:italic;margin-top:4px}.field{margin:12px 0}.field label{display:block;font-weight:bold;margin-bottom:5px}input[type=text]{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px}.q{border:1px solid #dce3ec;border-radius:12px;padding:14px;margin:12px 0}.q p{margin:0 0 10px}.blank{display:inline-block;max-width:260px;min-width:150px;vertical-align:middle}.choices{display:grid;gap:8px}.choices label{display:block;border:1px solid #e0e6ee;padding:9px 11px;border-radius:8px;cursor:pointer;font-weight:normal}.choices input{margin-right:8px}.muted{color:#64748b;font-size:13px}.wordcount{font-weight:bold;color:#43556c}.btn{width:100%;border:0;background:#2457a6;color:#fff;padding:14px;border-radius:10px;font-size:16px;font-weight:bold;margin-top:18px;cursor:pointer}.btn:disabled{opacity:.5}.result{display:none;text-align:center;background:#f0f7f3;border:1px solid #cce6d5;border-radius:14px;padding:22px;margin-top:20px}.score{font-size:42px;font-weight:bold;color:#187448}.result h2{text-align:center}.note{font-size:13px;color:#64748b}.locked input{pointer-events:none}.hidden{display:none}
+@media(max-width:600px){.panel{padding:16px}h1{font-size:21px}.blank{min-width:120px;max-width:100%;display:block;margin-top:8px}}
+</style></head><body><main><div class="panel">
+<h1>TATA BAHASA / GRAMMAR</h1><h2>Imbuhan meN- dan Me-kan</h2>
+<div class="sub">Latihan interaktif · 3 bagian</div>
+<div id="identity">
+<h2 style="text-align:left">Identitas Siswa / Student Information</h2>
+<div class="field"><label for="student">Nama / Name</label><input id="student" type="text" placeholder="Tuliskan nama / Enter your name"></div>
+<div class="field"><label for="className">Kelas / Class</label><input id="className" type="text" placeholder="Tuliskan kelas / Enter your class"></div>
+<div class="instructions"><b>Petunjuk Umum / General Instructions</b><br>
+1. Tuliskan nama dan kelas terlebih dahulu. <span class="en">Enter your name and class first.</span>
+2. Kerjakan semua soal dengan teliti. <span class="en">Answer all questions carefully.</span>
+3. Pilih atau tulis jawaban yang paling tepat. <span class="en">Choose or type the most appropriate answer.</span>
+4. Klik tombol Kirim Jawaban setelah selesai. <span class="en">Click Submit Answers when you have finished.</span>
+5. Setelah dikirim, jawaban tidak dapat diubah atau ditinjau kembali. <span class="en">After submission, your answers cannot be changed or reviewed.</span>
+6. Setelah menyelesaikan latihan, ambil screenshot yang menampilkan nilai akhir, lalu unggah screenshot tersebut ke Google Classroom (GC). <span class="en">After completing the exercise, take a screenshot showing your final score, then upload it to Google Classroom (GC).</span>
+</div></div>
+<form id="quiz">
+<div class="section"><h2>I. meN- atau Me-kan?</h2>
+<div class="instructions"><b>Instruksi:</b> Lengkapilah kalimat atau percakapan berikut dengan bentuk kata kerja yang tepat. Perhatikan konteks kalimat untuk menentukan apakah bentuk meN- atau Me-kan yang sesuai.
+<span class="en"><b>Instruction:</b> Complete the sentences or conversations with the correct verb form. Use the context to decide whether meN- or Me-kan is appropriate.</span></div>
+<div id="part1"></div></div>
+<div class="section"><h2>II. Benar atau Salah? / True or False?</h2>
+<div class="instructions"><b>Instruksi:</b> Bacalah setiap kalimat dengan teliti. Pilih Benar atau Salah sesuai dengan ketepatan penggunaan imbuhan dalam kalimat.
+<span class="en"><b>Instruction:</b> Read each sentence carefully. Choose True or False based on whether the affix is used correctly.</span></div>
+<div id="part2"></div></div>
+<div class="section"><h2>III. Pilihlah Jawaban yang Paling Tepat! / Choose the Best Answer!</h2>
+<div class="instructions"><b>Instruksi:</b> Pilihlah bentuk kata kerja yang paling tepat untuk melengkapi setiap kalimat berdasarkan konteksnya.
+<span class="en"><b>Instruction:</b> Choose the most appropriate verb form to complete each sentence based on its context.</span></div>
+<div id="part3"></div></div>
+<div class="instructions wordcount" id="progress">Jumlah jawaban terisi / Answers completed: 0/57</div>
+<p class="note">Jawaban kosong akan dihitung sebagai salah. / Unanswered questions will be marked incorrect.</p>
+<button class="btn" id="submit" type="submit">Kirim Jawaban / Submit Answers</button>
+</form>
+<div id="result" class="result"></div>
+</div></main>
+<script>
+const p1=[
+["Mendaftar atau mendaftarkan",[
+["Lestari berkata: “Saya mau ______ untuk kursus bahasa Belanda.”","mendaftar"],
+["A: “Apakah saya bisa ______ teman saya?”","mendaftarkan"],
+["B: “Ya, Anda bisa ______ teman Anda.”","mendaftarkan"]]],
+["Mengambil atau mengambilkan",[
+["Saya tidak punya waktu untuk ______ pesanan saya.","mengambil"],
+["Maukah Anda ______ pesanan saya?","mengambilkan"],
+["B: “Ya, saya akan ______ pesanan Anda.”","mengambilkan"],
+["Jangan lupa ______ buku-buku itu dan taruh di dalam lemari buku.","mengambil"]]],
+["Membaca atau membacakan",[
+["Maukah kamu ______ suratnya untuk saya?","membacakan"],
+["Kamu sudah ______ koran hari ini?","membaca"],
+["Saya belum sempat ______ koran hari ini.","membaca"]]],
+["Membuat atau membuatkan",[
+["Setiap hari, saya ______ makanan untuk beliau.","membuatkan"],
+["Anda harus ______ kalimat yang baik dan benar.","membuat"]]],
+["Membuka atau membukakan",[
+["Dina menunggu sopirnya ______ pintu mobil untuknya.","membukakan"],
+["Saya tidak pernah ______ lemari itu.","membuka"],
+["Mungkin orang lain yang ______ lemari itu.","membuka"]]],
+["Melempar atau melemparkan",[
+["Polisi mencari orang yang ______ petasan ke arah gedung itu.","melemparkan"],
+["Saya melihat seseorang ______ batu ke arah anjing liar.","melempar"],
+["Petugas itu ______ kertas yang sedang dibacanya ke tempat sampah.","melemparkan"]]],
+["Menyumbang atau menyumbangkan",[
+["Para pengusaha kaya akan ______ kepada yayasan tersebut.","menyumbang"],
+["Saya ingin ______ baju-baju saya kepada korban bencana di Aceh.","menyumbangkan"]]],
+["Menusuk atau menusukkan",[
+["Mardi ditangkap polisi karena ______ temannya dengan pisau.","menusuk"],
+["Wanita itu menusukkan pisau ke dadanya.","menusukkan"],
+["Dia mencoba ______ pisau ke dalam tanah.","menusukkan"]]],
+["Meminjam atau meminjamkan",[
+["Kusuma sering ______ kamus saya.","meminjam"],
+["Saya tidak mau ______ kamus saya kepadanya lagi.","meminjamkan"]]],
+["Menyewa atau menyewakan",[
+["Saya ingin ______ rumah saja.","menyewa"],
+["Apakah Anda mau ______ rumah Anda kepada saya?","menyewakan"]]]
+];
+const p2=[
+["Saya hilang mobil kemarin.","false"],["Mereka belum menyalakan lampu di ruang itu.","true"],
+["Kakek saya berdiri perusahaan ini pada tahun 1960.","false"],["Mereka membukakan pintu gedung untuk saya.","true"],
+["Apakah Anda bisa menjualkan rumah saya dengan harga tinggi?","true"],["Anda tidak boleh mengerjakan saya PR.","false"],
+["Maaf, kami tidak bisa membawakan oleh-oleh dari Bali untuk Anda.","true"],["Sopir saya akan membawakan buku-buku itu untuk saya.","true"],
+["Anak-anak nakal itu memukul tongkat ke arah anjing itu.","false"],["Siapa yang menjatuhkan kacamata saya?","true"],
+["Saya akan mencarikan anak saya sekolah yang bagus.","true"],["Apakah mereka sudah memuncul?","false"],
+["Daging ini membeku. Saya harus mencair daging itu sekarang.","false"],["Teman saya menghitam rambutnya di salon.","false"],
+["Setiap malam, saya membacakan sebuah cerita yang bagus kepada anak-anak saya.","true"],["Bapak Untung membelikan mahasiswa BIPA kamus baru.","true"],
+["Tina menghilangkan saya kamus.","false"],["Ketika sakit, Ibu memasakkan saya bubur yang enak.","true"],
+["Anda tidak boleh melemparkan dia kertas.","false"],["Maukah Anda mencucikan mobil untuk saya?","true"]
+];
+const p3=[
+["Petugas meminta saya untuk ______ surat itu ke kantor pos.",["mengantar","membacakan"],"mengantar"],
+["Saya selalu ______ buku setiap hari agar lebih banyak tahu.",["membaca","membacakan"],"membaca"],
+["Siti ingin ______ hadiah ini kepada gurunya.",["memberi","membelikan"],"memberi"],
+["Petugas kebun sedang ______ pohon besar yang tumbang di jalan.",["memotong","memotongkan"],"memotong"],
+["Ibu meminta saya untuk ______ adik selimut karena dia sedang kedinginan.",["mengambil","mengambilkan"],"mengambilkan"],
+["Tina telah berhasil ______ tugas kelompoknya dengan baik.",["menyelesaikan","menyelesaikannya"],"menyelesaikan"],
+["Petani di desa itu sering ______ hasil panen mereka di pasar.",["menjual","menjualkan"],"menjual"],
+["Kakak membantu ibu dengan ______ adik baju baru.",["membeli","membelikan"],"membelikan"],
+["Setiap malam, ayah selalu ______ kami sebuah cerita sebelum tidur.",["membacakan","membaca"],"membacakan"],
+["Anak-anak itu sering ______ tembok sekolah dengan bola.",["melempari","melemparkan"],"melempari"]
+];
+const el=(tag,cls,html)=>{let x=document.createElement(tag);if(cls)x.className=cls;if(html!==undefined)x.innerHTML=html;return x};
+let p1count=0;
+p1.forEach((group,gi)=>{let h=el("h3","",`${gi+1}. ${group[0]}`);document.getElementById("part1").appendChild(h);group[1].forEach((item,qi)=>{p1count++;let d=el("div","q");d.innerHTML=`<p>${item[0].replace("______","<input class='blank' type='text' name='p1_${gi}_${qi}' aria-label='Jawaban bagian I nomor ${p1count}' placeholder='Jawaban / Answer'>")}</p>`;document.getElementById("part1").appendChild(d)})});
+p2.forEach((q,i)=>{let d=el("div","q");d.innerHTML=`<p><b>${i+1}.</b> ${q[0]}</p><div class="choices"><label><input type="radio" name="p2_${i}" value="true"> Benar / True</label><label><input type="radio" name="p2_${i}" value="false"> Salah / False</label></div>`;document.getElementById("part2").appendChild(d)});
+p3.forEach((q,i)=>{let d=el("div","q");d.innerHTML=`<p><b>${i+1}.</b> ${q[0]}</p><div class="choices">${q[1].map((v,j)=>`<label><input type="radio" name="p3_${i}" value="${v}">${String.fromCharCode(97+j)}. ${v}</label>`).join("")}</div>`;document.getElementById("part3").appendChild(d)});
+const form=document.getElementById("quiz"),progress=document.getElementById("progress");
+function totalAnswered(){let n=0;document.querySelectorAll('#quiz input[type=text]').forEach(x=>{if(x.value.trim())n++});for(let i=0;i<20;i++)if(form.querySelector(`[name=p2_${i}]:checked`))n++;for(let i=0;i<10;i++)if(form.querySelector(`[name=p3_${i}]:checked`))n++;return n}
+form.addEventListener("input",()=>progress.textContent=`Jumlah jawaban terisi / Answers completed: ${totalAnswered()}/57`);
+form.addEventListener("submit",e=>{e.preventDefault();let name=document.getElementById("student").value.trim(),cl=document.getElementById("className").value.trim();if(!name||!cl){alert("Silakan isi nama dan kelas terlebih dahulu. / Please enter your name and class first.");return}
+let score=0; p1.forEach((g,gi)=>g[1].forEach((q,qi)=>{let v=form.querySelector(`[name=p1_${gi}_${qi}]`).value.trim().toLowerCase().replace(/\s+/g," ");if(v===q[1])score++}));
+p2.forEach((q,i)=>{if(form.querySelector(`[name=p2_${i}]:checked`)?.value===q[1])score++});
+p3.forEach((q,i)=>{if(form.querySelector(`[name=p3_${i}]:checked`)?.value===q[2])score++});
+form.classList.add("hidden");document.getElementById("identity").classList.add("hidden");let r=document.getElementById("result");r.style.display="block";r.innerHTML=`<h2>Hasil Latihan / Quiz Results</h2><p><b>Nama / Name:</b> ${esc(name)}<br><b>Kelas / Class:</b> ${esc(cl)}</p><div class="score">${score}/57</div><h2>Nilai Akhir / Final Score: ${Math.round(score/57*100)}/100</h2><p>Jawaban telah dikirim dan dikunci. Anda tidak dapat mengubah atau meninjau kembali jawaban.</p><p><b>Langkah terakhir:</b> Ambil tangkapan layar (screenshot) yang menampilkan nilai akhir, lalu unggah ke Google Classroom (GC) sebagai bukti bahwa kamu telah menyelesaikan latihan ini.</p><p class="en"><b>Final step:</b> Take a screenshot showing your final score and upload it to Google Classroom (GC) as proof that you have completed this exercise.</p><p class="note">Jawaban telah dikirim dan dikunci. Kamu tidak dapat mengubah atau meninjau kembali jawaban.<br>Your answers have been submitted and locked. You cannot change or review them.</p>`;window.scrollTo(0,0)});
+function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+</script></body></html>
